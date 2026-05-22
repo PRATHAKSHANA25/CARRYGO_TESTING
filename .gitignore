@@ -1,0 +1,7 @@
+target/
+*.class
+*.log
+.idea/
+*.iml
+.claude/
+TestDesign_CarryGo_Updated.xlsx
